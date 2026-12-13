@@ -19,9 +19,9 @@ SECRET_KEY = 'django-insecure-4h9#5-n&*j)+3-(v=evn)nde@s-sns3erywt!a#$zyzpvqp)no
 DEBUG = True
 
 ALLOWED_HOSTS = [
+    "kalingabckend.onrender.com",
     "localhost",
     "127.0.0.1",
-    "10.0.2.2",
 ]
 
 # ==================================================
